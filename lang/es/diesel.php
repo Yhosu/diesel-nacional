@@ -91,7 +91,18 @@ return [
     'download_pdf' => 'Descargar menú en PDF',
     'seo' => [
         'description' => 'A lo largo de casi un cuarto de siglo, Diesel Nacional es un espacio para compartir o disfrutar tu tiempo a solas. Ubicado en La Paz, la capital más alta y una de las "7 Ciudades Maravilla del Mundo", Diesel nacional es ya un verdadero clásico en la vida nocturna de la ciudad.',
-        'keywords' => 'Diesel nacional, La Paz, Bolivia, Comida boliviana, Ciudad maravilla'
+        'keywords' => 'Diesel nacional, La Paz, Bolivia, Comida boliviana, Ciudad maravilla',
+        'pages' => [
+            'home_title' => 'Diesel Nacional | Resto-Bar-Grill en La Paz, Bolivia',
+            'menu_title' => 'Menú :category | Diesel Nacional',
+            'menu_description' => 'Descubre nuestra carta de :category en Diesel Nacional, La Paz. Cortes a la parrilla, tragos y la mejor atmósfera.',
+            'about_title' => 'Nosotros | Diesel Nacional',
+            'about_description' => 'Conoce la historia y propuesta gastronómica de Diesel Nacional en La Paz, Bolivia.',
+            'contact_title' => 'Contacto y Reservas | Diesel Nacional',
+            'contact_description' => 'Contáctanos para reservaciones y pedidos en Av. 20 de octubre 2271, La Paz. WhatsApp +591 70155405.',
+            'blog_title' => 'Noticias y Eventos | Diesel Nacional',
+            'blog_description' => 'Entérate de los próximos eventos, novedades y noches especiales en Diesel Nacional.',
+        ],
     ],
     'express_grill' => [
         'page_title' => 'Diesel Nacional | Classic & Express Grill - To Go',

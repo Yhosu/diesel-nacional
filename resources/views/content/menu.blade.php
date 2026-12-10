@@ -1,4 +1,11 @@
 <x-master-layout>
+    @section('title', __('diesel.seo.pages.menu_title', ['category' => $category->name]))
+    @section('description', $category->detail ?: __('diesel.seo.pages.menu_description', ['category' => $category->name]))
+    @section('keywords', $category->name . ', ' . __('diesel.seo.keywords'))
+    @section('canonical', route('menu', ['code' => $category->code]))
+    @if($category->image)
+        @section('og_image', \Asset::get_image_path('category-image', 'normal', $category->image))
+    @endif
     
     <div class="content woocommerce">
         <section class="parallax-section hero-section hidden-section" data-scrollax-parent="true">

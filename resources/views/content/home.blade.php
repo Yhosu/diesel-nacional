@@ -1,4 +1,9 @@
 <x-master-layout>
+    @section('title', __('diesel.seo.pages.home_title'))
+    @section('description', __('diesel.seo.description'))
+    @section('keywords', __('diesel.seo.keywords'))
+    @section('canonical', route('home'))
+
     <!-- hero-wrap-->
     <div class="hero-wrap fl-wrap full-height" data-scrollax-parent="true" id="sec1">
         <div class="bg par-elem "  data-bg="{{ asset('assets/img/content/Foto-para-banner.webp') }}" data-scrollax="properties: { translateY: '30%' }" fetchpriority="high"></div>

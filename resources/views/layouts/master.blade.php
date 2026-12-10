@@ -8,7 +8,9 @@
     <meta name="description" content="@yield('description', __('diesel.seo.description'))">
     <meta name="keywords" content="@yield('keywords', __('diesel.seo.keywords'))">
     <meta name="author" content="{{ config('jagq.author') }}">
+    <meta name="robots" content="@yield('robots', 'index, follow')">
     <title>@yield('title', config('app.name'))</title>
+    <link rel="canonical" href="@yield('canonical', url()->current())">
     <link rel="preload" as="image" href="{{ asset('assets/templates/master/dark/images/bg/brush-dec.webp') }}" fetchpriority="high" />
 
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/reset.css') }}">
@@ -17,9 +19,43 @@
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/dark-style.css') }}">
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/color.css') }}">
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/extra/extra.css') }}">
-    
-    
-    <meta property="og:image" content="https://dieselnacional.pub/assets/img/content/Foto-para-banner.webp"/>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="@yield('og_type', 'website')"/>
+    <meta property="og:site_name" content="Diesel Nacional"/>
+    <meta property="og:locale" content="{{ app()->getLocale() === 'en' ? 'en_US' : 'es_BO' }}"/>
+    <meta property="og:url" content="@yield('canonical', url()->current())"/>
+    <meta property="og:title" content="@yield('title', config('app.name'))"/>
+    <meta property="og:description" content="@yield('description', __('diesel.seo.description'))"/>
+    <meta property="og:image" content="@yield('og_image', asset('assets/img/content/Foto-para-banner.webp'))"/>
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="@yield('title', config('app.name'))"/>
+    <meta name="twitter:description" content="@yield('description', __('diesel.seo.description'))"/>
+    <meta name="twitter:image" content="@yield('og_image', asset('assets/img/content/Foto-para-banner.webp'))"/>
+
+    @hasSection('schema')
+        @yield('schema')
+    @else
+        <script type="application/ld+json">
+        {!! json_encode([
+            '@context' => 'https://schema.org',
+            '@type' => 'Restaurant',
+            'name' => 'Diesel Nacional',
+            'url' => url('/home'),
+            'image' => asset('assets/img/content/Foto-para-banner.webp'),
+            'telephone' => '+59170155405',
+            'servesCuisine' => ['Grill', 'Steakhouse', 'Bolivian', 'Bar'],
+            'address' => [
+                '@type' => 'PostalAddress',
+                'streetAddress' => 'Av. 20 de octubre 2271',
+                'addressLocality' => 'La Paz',
+                'addressCountry' => 'BO',
+            ],
+        ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) !!}
+        </script>
+    @endif
     @stack('prehead')
 
     @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))

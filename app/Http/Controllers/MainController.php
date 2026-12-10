@@ -93,6 +93,38 @@ class MainController extends Controller
 		return view('content.blog');
 	}
 
+	public function sitemap() {
+		$urls = [
+			['loc' => route('home'), 'priority' => '1.0', 'changefreq' => 'weekly'],
+			['loc' => route('classic-express-grill'), 'priority' => '0.9', 'changefreq' => 'weekly'],
+			['loc' => url('/about-us'), 'priority' => '0.7', 'changefreq' => 'monthly'],
+			['loc' => url('/contact'), 'priority' => '0.7', 'changefreq' => 'monthly'],
+			['loc' => url('/blog'), 'priority' => '0.6', 'changefreq' => 'weekly'],
+		];
+
+		$categories = \App\Models\Category::where('active', 1)->orderBy('order', 'ASC')->get();
+		foreach ($categories as $category) {
+			$urls[] = [
+				'loc' => route('menu', ['code' => $category->code]),
+				'priority' => '0.9',
+				'changefreq' => 'weekly',
+			];
+		}
+
+		$xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+		$xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+		foreach ($urls as $item) {
+			$xml .= "  <url>\n";
+			$xml .= '    <loc>' . htmlspecialchars($item['loc'], ENT_XML1, 'UTF-8') . "</loc>\n";
+			$xml .= '    <changefreq>' . $item['changefreq'] . "</changefreq>\n";
+			$xml .= '    <priority>' . $item['priority'] . "</priority>\n";
+			$xml .= "  </url>\n";
+		}
+		$xml .= '</urlset>';
+
+		return response($xml, 200)->header('Content-Type', 'application/xml');
+	}
+
 	public function findLogout() {
 		\Auth::logout();
 		return redirect('home');

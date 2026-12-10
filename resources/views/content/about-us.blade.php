@@ -1,4 +1,8 @@
 <x-master-layout>
+    @section('title', __('diesel.seo.pages.about_title'))
+    @section('description', __('diesel.seo.pages.about_description'))
+    @section('keywords', __('diesel.seo.keywords'))
+    @section('canonical', url('/about-us'))
     <div class="content">
         <section class="parallax-section hero-section hidden-section" data-scrollax-parent="true">
             <div class="bg par-elem "  data-bg="https://restabook.kwst.net/dark/images/bg/12.jpg" data-scrollax="properties: { translateY: '30%' }"></div>

@@ -1,6 +1,9 @@
 <x-master-layout>
     @section('title', __('diesel.express_grill.page_title'))
     @section('description', __('diesel.express_grill.meta_description'))
+    @section('keywords', 'Classic & Express Grill, Chancho a la Cruz, To Go, Takeaway, ' . __('diesel.seo.keywords'))
+    @section('canonical', route('classic-express-grill'))
+    @section('og_image', asset('assets/express-grill/Fotos%20para%20Banner%20Dn/IMG_8353.jpeg'))
 
     @push('head')
     <style>

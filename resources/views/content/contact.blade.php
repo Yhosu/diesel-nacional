@@ -1,4 +1,8 @@
 <x-master-layout>
+    @section('title', __('diesel.seo.pages.contact_title'))
+    @section('description', __('diesel.seo.pages.contact_description'))
+    @section('keywords', __('diesel.seo.keywords'))
+    @section('canonical', url('/contact'))
     <div class="content">
         <section class=" no-padding dark-bg hidden-section">
             <div class="map-container">

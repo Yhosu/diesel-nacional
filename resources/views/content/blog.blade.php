@@ -1,4 +1,8 @@
 <x-master-layout>
+    @section('title', __('diesel.seo.pages.blog_title'))
+    @section('description', __('diesel.seo.pages.blog_description'))
+    @section('keywords', __('diesel.seo.keywords'))
+    @section('canonical', url('/blog'))
     <div class="content">
         <!--  section  -->  
         <section class="parallax-section hero-section hidden-section" data-scrollax-parent="true">

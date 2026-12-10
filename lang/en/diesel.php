@@ -91,7 +91,18 @@ return [
     'download_pdf' => 'Download menu in PDF',
     'seo' => [
         'description' => 'For almost 25 years, Diesel nacional has been the go-to spot for sharing moments with others or simply spending time solo. Nestled in La Paz, the highest altitude capital city and one of the "7 Wonder Cities of the World," Diesel Nacional stands today as a true classic in the city`s nightlife.',
-        'keywords' => 'Diesel nacional, La Paz, Bolivia, Bolivian food, Wonder city'
+        'keywords' => 'Diesel nacional, La Paz, Bolivia, Bolivian food, Wonder city',
+        'pages' => [
+            'home_title' => 'Diesel Nacional | Resto-Bar-Grill in La Paz, Bolivia',
+            'menu_title' => ':category Menu | Diesel Nacional',
+            'menu_description' => 'Explore our :category menu at Diesel Nacional, La Paz. Chargrilled cuts, cocktails and great atmosphere.',
+            'about_title' => 'About Us | Diesel Nacional',
+            'about_description' => 'Learn about the story and culinary experience of Diesel Nacional in La Paz, Bolivia.',
+            'contact_title' => 'Contact & Reservations | Diesel Nacional',
+            'contact_description' => 'Reach us for table reservations and orders at Av. 20 de octubre 2271, La Paz. WhatsApp +591 70155405.',
+            'blog_title' => 'News & Events | Diesel Nacional',
+            'blog_description' => 'Stay up to date with upcoming events and special nights at Diesel Nacional.',
+        ],
     ],
     'express_grill' => [
         'page_title' => 'Diesel Nacional | Classic & Express Grill - To Go',

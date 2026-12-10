@@ -22,6 +22,7 @@ Route::redirect('/express-grill', '/classic-express-grill');
 Route::get('/about-us',                              [MainController::class, 'showAbout']);
 Route::get('/contact',                               [MainController::class, 'showContact']);
 Route::get('/blog',                                  [MainController::class, 'showBlog']);
+Route::get('/sitemap.xml',                           [MainController::class, 'sitemap'])->name('sitemap');
 Route::post('/post-contact-form',                    [ProcessController::class, 'postContactForm'])->name('contact-form');
 Route::get('/logout',                                [MainController::class, 'findLogout']);
 Route::get('/change-locale/{lang}',                  [MainController::class, 'changeLocale'])->name('language');

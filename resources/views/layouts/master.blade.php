@@ -18,7 +18,7 @@
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/style.css') }}">
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/dark-style.css') }}">
     <link type="text/css" rel="stylesheet" href="{{ asset('assets/templates/master/dark/css/color.css') }}">
-    <link type="text/css" rel="stylesheet" href="{{ asset('assets/extra/extra.css') }}">
+    <link type="text/css" rel="stylesheet" href="{{ asset('assets/extra/extra.css') }}?v={{ filemtime(public_path('assets/extra/extra.css')) }}">
 
     <!-- Open Graph -->
     <meta property="og:type" content="@yield('og_type', 'website')"/>

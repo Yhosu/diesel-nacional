@@ -271,7 +271,7 @@
                             <div class="gallery-item {{ $category->code }}">
                                 <div class="grid-item-holder hov_zoom">
                                     <a href="{{ \Asset::get_image_path('menu-item-image', 'normal', $menuItem->image ) }}" class="box-media-zoom   popup-image"><i class="fal fa-search"></i></a>
-                                    <img  src="{{ \Asset::get_image_path('menu-item-image', 'normal', $menuItem->image ) }}" alt="">
+                                    <img loading="lazy" decoding="async" src="{{ \Asset::get_image_path('menu-item-image', 'normal', $menuItem->image ) }}" alt="{{ $menuItem->title }}">
                                 </div>
                             </div>
                         @endforeach

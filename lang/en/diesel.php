@@ -92,5 +92,97 @@ return [
     'seo' => [
         'description' => 'For almost 25 years, Diesel nacional has been the go-to spot for sharing moments with others or simply spending time solo. Nestled in La Paz, the highest altitude capital city and one of the "7 Wonder Cities of the World," Diesel Nacional stands today as a true classic in the city`s nightlife.',
         'keywords' => 'Diesel nacional, La Paz, Bolivia, Bolivian food, Wonder city'
-    ]    
+    ],
+    'express_grill' => [
+        'page_title' => 'Diesel Nacional | Classic & Express Grill - To Go',
+        'meta_description' => 'Wood-fired Pork on the Cross, Diesel Nacional Classic meats To Go and Express Grill Takeaway! Order via WhatsApp +591 70155405.',
+        'hero_eyebrow' => 'Classic & Express Grill - To Go',
+        'hero_subtitle' => 'Wood-Fired Pork on the Cross! To Go',
+        'explore_menu' => 'Explore Menu',
+        'order_whatsapp' => 'Order via WhatsApp',
+        'nav' => [
+            'chancho' => 'Pork on the Cross',
+            'classic' => 'Classic To Go',
+            'express' => 'Express Grill',
+            'orders' => 'Orders',
+        ],
+        'sec1' => [
+            'eyebrow' => 'Wood-Fired Specialty',
+            'title' => 'Pork on the Cross! To Go',
+            'items' => [
+                'main' => [
+                    'badge' => 'Wood-Fired',
+                    'title' => 'Pork on the Cross',
+                    'desc' => 'Slow-roasted over wood fire for crispy crackling and tender, juicy meat, ready to take home.',
+                ],
+                'top' => [
+                    'badge' => 'Open Fire',
+                    'title' => 'Wood-Roasted Pork',
+                    'desc' => 'Traditional cross-roasting over selected wood embers with the unmistakable flavor of Diesel Nacional.',
+                ],
+                'bottom' => [
+                    'badge' => 'To Go | Takeaway',
+                    'title' => 'Pork on the Cross at Your Table',
+                    'desc' => 'Served with Andean corn, potatoes, sweet potato, fresh salad and our house sauces to enjoy at home.',
+                ],
+            ],
+        ],
+        'sec2' => [
+            'eyebrow' => 'To Go | Takeaway',
+            'title' => 'Now! Diesel Nacional Classic Cuts at Your Table!',
+            'items' => [
+                'main' => [
+                    'badge' => 'To Share',
+                    'title' => 'Classic Mixed Grill',
+                    'desc' => 'Full chargrilled selection: beef cuts, artisanal sausages, blood sausage, chicken and sides made to share.',
+                ],
+                'top' => [
+                    'badge' => 'Classic To Go',
+                    'title' => 'Classic Grilled Steak',
+                    'desc' => 'Juicy flame-seared beef cut served with roasted onions, grilled tomato, crispy fries and chimichurri.',
+                ],
+                'bottom' => [
+                    'badge' => 'Classic To Go',
+                    'title' => 'Grilled Beef Ribs',
+                    'desc' => 'Tender chargrilled short ribs with golden fries, roasted vegetables and artisanal chimichurri.',
+                ],
+            ],
+        ],
+        'sec3' => [
+            'eyebrow' => 'Takeaway | On the Go',
+            'title' => 'Diesel Express Grill',
+            'items' => [
+                'main' => [
+                    'badge' => 'Takeaway | On the Go',
+                    'title' => 'Express Choripán',
+                    'desc' => 'Grilled artisanal sausages in freshly baked crusty bread topped with fresh pico de gallo and chimichurri.',
+                ],
+                'top' => [
+                    'badge' => 'Takeaway | On the Go',
+                    'title' => 'Express Grill Burger',
+                    'desc' => 'Chargrilled beef patty with melted cheddar, fresh tomato, crisp lettuce and sesame artisan bun.',
+                ],
+                'bottom' => [
+                    'badge' => 'Takeaway | On the Go',
+                    'title' => 'Grilled Meat Bites',
+                    'desc' => 'Chargrilled beef bites with roasted vegetables, crusty bread, chimichurri and llajwa ready to go.',
+                ],
+            ],
+        ],
+        'orders' => [
+            'eyebrow' => 'Classic & Express Grill - To Go',
+            'title' => 'Orders & Pickup',
+            'subtitle' => 'Place your order directly or pick it up at our location. Ready to enjoy at home or on the go!',
+            'whatsapp_label' => 'WhatsApp Orders',
+            'whatsapp_note' => 'Fast response for To Go orders',
+            'phone_label' => 'Phone',
+            'phone_note' => 'Direct restaurant line',
+            'address_label' => 'Pickup Point',
+            'address_value' => 'Av. 20 de octubre 2271',
+            'address_note' => 'La Paz, Bolivia — In-store pickup',
+            'btn_whatsapp' => 'Order via WhatsApp',
+            'btn_download' => 'Download Express Grill Menu',
+            'whatsapp_prefill' => 'Hello Diesel Nacional, I would like to place a Classic & Express Grill To Go order',
+        ],
+    ],
 ];

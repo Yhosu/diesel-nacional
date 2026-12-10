@@ -17,6 +17,8 @@ Route::get('/test-queries', function () {
 
 Route::get('/home',                                  [MainController::class, 'showHome'])->name('home');
 Route::get('/menu/{code}',                           [MainController::class, 'showMenu'])->name('menu');
+Route::get('/classic-express-grill',                 [MainController::class, 'showClassicExpressGrill'])->name('classic-express-grill');
+Route::redirect('/express-grill', '/classic-express-grill');
 Route::get('/about-us',                              [MainController::class, 'showAbout']);
 Route::get('/contact',                               [MainController::class, 'showContact']);
 Route::get('/blog',                                  [MainController::class, 'showBlog']);

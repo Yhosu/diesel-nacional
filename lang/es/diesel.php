@@ -92,5 +92,97 @@ return [
     'seo' => [
         'description' => 'A lo largo de casi un cuarto de siglo, Diesel Nacional es un espacio para compartir o disfrutar tu tiempo a solas. Ubicado en La Paz, la capital más alta y una de las "7 Ciudades Maravilla del Mundo", Diesel nacional es ya un verdadero clásico en la vida nocturna de la ciudad.',
         'keywords' => 'Diesel nacional, La Paz, Bolivia, Comida boliviana, Ciudad maravilla'
-    ]    
+    ],
+    'express_grill' => [
+        'page_title' => 'Diesel Nacional | Classic & Express Grill - To Go',
+        'meta_description' => '¡Chancho a la Cruz a la leña, carnes del Diesel Nacional Classic To Go y Express Grill Takeaway! Pedidos por WhatsApp +591 70155405.',
+        'hero_eyebrow' => 'Classic & Express Grill - To Go',
+        'hero_subtitle' => '¡Chancho a la Cruz! Para llevar',
+        'explore_menu' => 'Explorar Menú',
+        'order_whatsapp' => 'Pedir por WhatsApp',
+        'nav' => [
+            'chancho' => 'Chancho a la Cruz',
+            'classic' => 'Classic To Go',
+            'express' => 'Express Grill',
+            'orders' => 'Pedidos',
+        ],
+        'sec1' => [
+            'eyebrow' => 'Especialidad a la Leña',
+            'title' => '¡Chancho a la Cruz! Para Llevar',
+            'items' => [
+                'main' => [
+                    'badge' => 'A la Leña',
+                    'title' => 'Chancho a la Cruz',
+                    'desc' => 'Cocción lenta al calor de la leña que logra un cuero crocante y carne tierna y jugosa, listo para llevar.',
+                ],
+                'top' => [
+                    'badge' => 'Fuego Vivo',
+                    'title' => 'Chancho a la Leña',
+                    'desc' => 'Asado artesanal en cruz tradicional sobre brasas de leña seleccionada, con el sabor inconfundible de Diesel Nacional.',
+                ],
+                'bottom' => [
+                    'badge' => 'To Go | Para Llevar',
+                    'title' => 'Chancho a la Cruz en tu Mesa',
+                    'desc' => 'Servido con choclo, papa, camote, ensalada fresca y nuestras salsas tradicionales para disfrutar en casa.',
+                ],
+            ],
+        ],
+        'sec2' => [
+            'eyebrow' => 'To Go | Para Llevar',
+            'title' => '¡Ahora! Carnes del Diesel Nacional Classic en tu mesa!',
+            'items' => [
+                'main' => [
+                    'badge' => 'Para Compartir',
+                    'title' => 'Parrillada Classic',
+                    'desc' => 'Selección completa a la brasa: cortes de res, chorizos, morcilla, pollo y guarniciones ideales para compartir en tu mesa.',
+                ],
+                'top' => [
+                    'badge' => 'Classic To Go',
+                    'title' => 'Corte Classic a la Parrilla',
+                    'desc' => 'Jugoso corte de res sellado a la brasa, acompañado de cebollas asadas, tomate, papas fritas y chimichurri.',
+                ],
+                'bottom' => [
+                    'badge' => 'Classic To Go',
+                    'title' => 'Costillar / Tira de Asado',
+                    'desc' => 'Tierna tira de costilla a la parrilla con papas fritas doradas, vegetales asados y chimichurri artesanal.',
+                ],
+            ],
+        ],
+        'sec3' => [
+            'eyebrow' => 'Takeaway | Al Paso',
+            'title' => 'Express Grill de Diesel',
+            'items' => [
+                'main' => [
+                    'badge' => 'Takeaway | Al Paso',
+                    'title' => 'Choripanes Express',
+                    'desc' => 'Chorizos seleccionados a la parrilla en pan recién horneado con pico de gallo fresco y chimichurri de la casa.',
+                ],
+                'top' => [
+                    'badge' => 'Takeaway | Al Paso',
+                    'title' => 'Hamburguesa Express Grill',
+                    'desc' => 'Carne a la parrilla con queso cheddar fundido, tomate fresco, lechuga crocante y pan artesanal con sésamo.',
+                ],
+                'bottom' => [
+                    'badge' => 'Takeaway | Al Paso',
+                    'title' => 'Picada a la Parrilla',
+                    'desc' => 'Bocados de carne a la brasa con vegetales asados, pan crocante, chimichurri y llajwa listos para llevar.',
+                ],
+            ],
+        ],
+        'orders' => [
+            'eyebrow' => 'Classic & Express Grill - To Go',
+            'title' => 'Pedidos y Entregas',
+            'subtitle' => 'Haz tu pedido directo o pasa a recogerlo en nuestro local. ¡Listo para disfrutar en casa o al paso!',
+            'whatsapp_label' => 'WhatsApp Pedidos',
+            'whatsapp_note' => 'Atención rápida para pedidos To Go',
+            'phone_label' => 'Teléfono Fijo',
+            'phone_note' => 'Línea directa de restaurante',
+            'address_label' => 'Punto de Entrega',
+            'address_value' => 'Av. 20 de octubre 2271',
+            'address_note' => 'La Paz, Bolivia — Recojo en local',
+            'btn_whatsapp' => 'Hacer Pedido por WhatsApp',
+            'btn_download' => 'Descargar Menú Express Grill',
+            'whatsapp_prefill' => 'Hola Diesel Nacional, quiero hacer un pedido de Classic & Express Grill To Go',
+        ],
+    ],
 ];

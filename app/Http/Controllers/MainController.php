@@ -77,6 +77,10 @@ class MainController extends Controller
 		return view('content.menu', compact('category'));
 	}
 
+  	public function showClassicExpressGrill() {
+		return view('content.classic-express-grill');
+	}
+
   	public function showAbout() {
 		return view('content.about-us');
 	}

@@ -64,3 +64,32 @@
     transition: opacity 1000ms ease;
     opacity: 1;
 }
+
+.categories-flex-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.categories-flex-row::before,
+.categories-flex-row::after {
+    display: none !important;
+    content: none !important;
+}
+.categories-flex-row > [class*="col-"] {
+    float: none !important;
+    display: flex;
+    margin-bottom: 30px;
+}
+.categories-flex-row .team-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.categories-flex-row .team-photo img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+.categories-flex-row .team-info {
+    flex: 1;
+}

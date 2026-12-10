@@ -160,7 +160,7 @@
                     <div class="dots-separator fl-wrap"><span></span></div>
                 </div>
                 <div class="cards-wrap fl-wrap">
-                    <div class="row">
+                    <div class="row categories-flex-row">
                         <!--card item -->
                         @foreach ($categories as $key => $category)
                         <div class="col-md-3">

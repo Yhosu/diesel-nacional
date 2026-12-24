@@ -7,6 +7,14 @@ use Intervention\Image\ImageManager as Image;
 
 class Asset {
     public static function upload_image($file, $folder, $encode = false, $new_type = NULL, $width = NULL, $height = NULL, $extension = NULL) {
+        if (is_object($file) && method_exists($file, 'getClientOriginalExtension')) {
+            $ext = strtolower($file->getClientOriginalExtension());
+            $mime = strtolower((string) $file->getMimeType());
+            $allowedExts = ['jpg', 'jpeg', 'png', 'webp', 'gif'];
+            if (!in_array($ext, $allowedExts, true) || strpos($mime, 'image/') !== 0) {
+                return false;
+            }
+        }
         $filename = $folder.'_'.substr(str_shuffle("0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"), 0, 20);
         $image_folder = \App\Models\ImageFolder::where('name', $folder)->first();
         if($image_folder&&count($image_folder->image_sizes)>0){
@@ -73,12 +81,22 @@ class Asset {
     }
 
     public static function upload_file($file, $folder, $encode = false) {
+        $allowedExtensions = ['pdf'];
         if(is_object($file)){
+            $ext = strtolower($file->getClientOriginalExtension());
+            $mime = strtolower((string) $file->getMimeType());
+            if (!in_array($ext, $allowedExtensions, true) || $mime !== 'application/pdf') {
+                return false;
+            }
             $file_info = pathinfo($file->getClientOriginalName());
-            $filename = time().'_'.\Illuminate\Support\Str::slug($file_info['filename']).'.'.$file->getClientOriginalExtension();
+            $filename = time().'_'.\Illuminate\Support\Str::slug($file_info['filename']).'.'.$ext;
             $file->move('tmp', $filename);
         } else {
             $file_info = pathinfo($file);
+            $ext = strtolower($file_info['extension'] ?? '');
+            if (!in_array($ext, $allowedExtensions, true)) {
+                return false;
+            }
             if($encode===true){
                 if(config('app.system')=='linux'){
                     $file = utf8_decode(utf8_encode($file_info['dirname'].'/'.$file_info['basename']));
@@ -88,7 +106,7 @@ class Asset {
             } else {
                 $file = $file_info['dirname'].'/'.$file_info['basename'];
             }
-            $filename = time().'_'.\Illuminate\Support\Str::slug($file_info['filename']).'.'.$file_info['extension'];
+            $filename = time().'_'.\Illuminate\Support\Str::slug($file_info['filename']).'.'.$ext;
             copy($file, 'tmp/'.$filename);
         }
         $handle = fopen('tmp/'.$filename, 'r+');

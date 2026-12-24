@@ -10,25 +10,21 @@ Route::get('/', function() {
     return redirect('/home');
 });
 
-Route::get('/test-queries', function () {
-    return view('content.test');
-    vardump( \Func::getFilters( 'categories', 'es') );
-});
-
 Route::get('/home',                                  [MainController::class, 'showHome'])->name('home');
 Route::get('/menu/{code}',                           [MainController::class, 'showMenu'])->name('menu');
 Route::get('/classic-express-grill',                 [MainController::class, 'showClassicExpressGrill'])->name('classic-express-grill');
 Route::redirect('/express-grill', '/classic-express-grill');
-Route::get('/about-us',                              [MainController::class, 'showAbout']);
-Route::get('/contact',                               [MainController::class, 'showContact']);
-Route::get('/blog',                                  [MainController::class, 'showBlog']);
+Route::redirect('/about-us', '/home#sec2');
+Route::redirect('/contact', '/home#sec6');
+Route::redirect('/blog', '/home');
 Route::get('/sitemap.xml',                           [MainController::class, 'sitemap'])->name('sitemap');
 Route::post('/post-contact-form',                    [ProcessController::class, 'postContactForm'])->name('contact-form');
 Route::get('/logout',                                [MainController::class, 'findLogout']);
 Route::get('/change-locale/{lang}',                  [MainController::class, 'changeLocale'])->name('language');
-Route::get('/dashboard',                             [MainController::class, 'findDashboard']);
+Route::get('/dashboard', function() {
+    return redirect('/admin/dashboard');
+})->middleware('auth');
 Route::post('/load-more-products',                   [ProcessController::class, 'findLoadMoreProducts']);
-Route::get('/test-nodes/{id?}',                      [MainController::class, 'findTestNodes']);
 
 
 Route::middleware(['auth'])->prefix('admin')->group(function() {
@@ -51,6 +47,6 @@ Route::group(['prefix'=>'auth'], function(){
     });
 });
 
-Auth::routes();
+Auth::routes(['register' => false, 'reset' => false, 'verify' => false]);
 
 require __DIR__.'/auth.php';

@@ -87,7 +87,6 @@
                             <div class="images-collage-item" style="width:65%" data-position-left="68" data-position-top="-15" data-zindex="2" data-opacity="1.0">
                                 <img src="{{ \Asset::get_image_path('about-image_2', 'normal', $about->image_2) }}" alt="">
                             </div>
-                            <div class="images-collage-item col_par" style="width:120px" data-position-left="-23" data-position-top="-17" data-zindex="9" data-scrollax="properties: { translateY: '150px' }"><img src="https://restabook.kwst.net/dark/images/cube.png" alt=""></div>
                         </div>
                     </div>
                 </div>
@@ -238,7 +237,6 @@
                     <div class="section-dec sec-dec_bottom"></div>
                 </div>
                 {{-- <a href="about.html" class="btn fl-btn border-btn">Read More About us <i class="fal fa-long-arrow-right"></i></a> --}}
-                <div class="images-collage-item col_par" style="width:120px" data-position-left="83" data-position-top="87" data-zindex="1" data-scrollax="properties: { translateY: '150px' }"><img src="https://restabook.kwst.net/dark/images/cube.png" alt=""></div>
             </div>
             <div class="section-bg">
                 <div class="bg"  data-bg="{{ asset('assets/background/section-bg.png') }}"></div>

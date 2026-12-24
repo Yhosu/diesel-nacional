@@ -12,8 +12,14 @@ class MainController extends Controller
 	}
 
 	public function changeLocale( $locale ) {
-		\Session::put('locale', $locale);
-		return redirect($this->prev);
+		if (in_array($locale, ['es', 'en'], true)) {
+			\Session::put('locale', $locale);
+		}
+		$prevHost = parse_url($this->prev, PHP_URL_HOST);
+		if ($this->prev && (!$prevHost || $prevHost === request()->getHost())) {
+			return redirect($this->prev);
+		}
+		return redirect('/home');
 	}
 
   	public function showHome() {
@@ -97,9 +103,6 @@ class MainController extends Controller
 		$urls = [
 			['loc' => route('home'), 'priority' => '1.0', 'changefreq' => 'weekly'],
 			['loc' => route('classic-express-grill'), 'priority' => '0.9', 'changefreq' => 'weekly'],
-			['loc' => url('/about-us'), 'priority' => '0.7', 'changefreq' => 'monthly'],
-			['loc' => url('/contact'), 'priority' => '0.7', 'changefreq' => 'monthly'],
-			['loc' => url('/blog'), 'priority' => '0.6', 'changefreq' => 'weekly'],
 		];
 
 		$categories = \App\Models\Category::where('active', 1)->orderBy('order', 'ASC')->get();

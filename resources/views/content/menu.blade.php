@@ -62,8 +62,8 @@
             <div class="section-bg">
                 <div
                     class="bg"
-                    data-bg="https://webredox.net/demo/wp/restabook/dark/wp-content/themes/restabook/includes/images/bg/dec/section-bg.png"
-                    style="background-image: url('https://webredox.net/demo/wp/restabook/dark/wp-content/themes/restabook/includes/images/bg/dec/section-bg.png');"
+                    data-bg="{{ asset('assets/background/section-bg.png') }}"
+                    style="background-image: url('{{ asset('assets/background/section-bg.png') }}');"
                 ></div>
             </div>
             <div></div>

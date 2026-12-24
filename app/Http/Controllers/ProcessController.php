@@ -51,9 +51,15 @@ class ProcessController extends Controller
         unset($params['id'],$params['node'],$params['action'],$params['_token']);
         foreach ($params as $key => $value) {
             if( \Str::contains( $key, 'image' ) && !empty( $request->hasFile($key) ) && \Func::validateImageUrl( $value, $node . '-' . $key, $value, $item->$key ) ) {
-                $item->$key = \Asset::upload_image($request->file($key), $node . '-' . $key);
+                $uploadedImage = \Asset::upload_image($request->file($key), $node . '-' . $key);
+                if ($uploadedImage !== false) {
+                    $item->$key = $uploadedImage;
+                }
             } elseif( \Str::contains( $key, 'file' ) && !empty( $request->hasFile($key) ) && \Func::validateFileUrl( $value, $node . '-' . $key, $value, $item->$key ) ) {
-                $item->$key = \Asset::upload_file($request->file($key), $node . '-' . $key);
+                $uploadedFile = \Asset::upload_file($request->file($key), $node . '-' . $key);
+                if ($uploadedFile !== false) {
+                    $item->$key = $uploadedFile;
+                }
             } else {
                 $item->$key = $value;
             }
